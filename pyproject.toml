@@ -10,3 +10,6 @@ pythonpath = ["."]
 testpaths = ["tests"]
 [tool.ruff]
 line-length = 110
+
+[tool.setuptools.packages.find]
+include = ["app*"]
